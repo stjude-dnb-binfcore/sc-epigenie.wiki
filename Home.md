@@ -20,5 +20,5 @@ To begin using the **scEpiGenie** workflow, follow the instructions below to set
 
 ### Tutorial and Documentation
 
-Currently under construction. Stay tuned! 🚧🚧🚧 
+For a step-by-step guide on how to access the code, run the analysis, and request memory from the HPCF cluster, refer to the [README file](https://github.com/stjude-dnb-binfcore/sc-epigenie/blob/main/README.md) or the current Epigenie wiki page. Training sessions can also be provided upon request for St Jude users.
 
